@@ -742,3 +742,7 @@ git init
 git remote add origin https://github.com/YOUR-USERNAME/skincared-app.git
 git config --global user.name "Gia"
 git config --global user.email "giajchaudry@gmail.com"
+git status
+git add .
+git commit -m "Initial commit - Skincared App prototype"
+
