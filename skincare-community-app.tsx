@@ -738,3 +738,7 @@ const SkinCaredApp = () => {
 };
 
 export default SkinCaredApp;
+git init
+git remote add origin https://github.com/YOUR-USERNAME/skincared-app.git
+git config --global user.name "Gia"
+git config --global user.email "giajchaudry@gmail.com"
